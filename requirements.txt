@@ -1,0 +1,8 @@
+flask
+flask-cors
+tensorflow
+ultralytics
+opencv-python-headless
+pillow
+numpy
+gunicorn
